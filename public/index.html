@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#180d36">
+  <meta name="description" content="CapitalMaster Academy by CMA — build market knowledge, sharpen your analysis and grow with structured trading education.">
+  <title>CapitalMaster Academy | Learn. Analyse. Grow.</title>
+  <style>
+    :root{--ink:#f8f6ff;--muted:#b9b1d0;--bg:#10091f;--panel:#1b1230;--panel2:#24183e;--line:#382951;--purple:#8b5cf6;--red:#f04462;--green:#32d49a}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#39205e 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}.wrap{width:min(1160px,92%);margin:auto}
+    .top{height:76px;border-bottom:1px solid #ffffff12;display:flex;align-items:center;position:sticky;top:0;background:#10091feF;backdrop-filter:blur(16px);z-index:10}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.2px}.mark{width:39px;height:39px;border-radius:13px;background:linear-gradient(140deg,var(--purple),var(--red));display:grid;place-items:center;font-weight:950;box-shadow:0 8px 28px #8b5cf644}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px}
+    .links{display:flex;gap:27px;color:#d4cde4;font-size:13px}.links a:hover{color:white}.actions{display:flex;gap:10px;align-items:center}.btn{border:1px solid var(--line);background:#ffffff08;color:white;padding:11px 17px;border-radius:11px;font-weight:700;font-size:13px}.btn:hover{border-color:#9c7af2}.btn.primary{border:0;background:linear-gradient(110deg,var(--purple),#6940d4);box-shadow:0 9px 28px #7c3aed38}.btn.red{background:linear-gradient(110deg,#f04462,#c92551);border:0}.menu{display:none}
+    .hero{padding:82px 0 64px;display:grid;grid-template-columns:1.04fr .96fr;gap:50px;align-items:center}.eyebrow{display:inline-flex;gap:9px;align-items:center;border:1px solid #a78bfa55;background:#8b5cf61a;color:#d8c8ff;border-radius:99px;padding:7px 12px;font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+    h1{font-size:clamp(42px,5.5vw,68px);line-height:1.04;letter-spacing:-2.8px;margin:22px 0}.gradient{background:linear-gradient(90deg,#c7a8ff,#ff8296);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{color:var(--muted);font-size:17px;max-width:530px}.hero-buttons{display:flex;gap:12px;margin:27px 0 22px;flex-wrap:wrap}.trust{display:flex;gap:19px;color:#a99fbe;font-size:11px;flex-wrap:wrap}.trust span:before{content:"✓";color:var(--green);margin-right:7px}
+    .terminal{border:1px solid #ffffff1b;border-radius:22px;background:linear-gradient(145deg,#24183d,#160e28);padding:20px;box-shadow:0 28px 80px #0008;position:relative;overflow:hidden}.terminal:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:#8b5cf622;filter:blur(35px);right:-90px;top:-130px}.term-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff12;padding-bottom:15px;position:relative}.term-head b{font-size:13px}.live{font-size:10px;color:var(--green);letter-spacing:1px}.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}.price{background:#ffffff08;border:1px solid #ffffff0d;padding:12px;border-radius:12px}.price small{color:#a99fbe;font-size:10px}.price strong{display:block;font-size:20px;margin:4px 0}.up{color:var(--green);font-size:11px}.down{color:#ff7188;font-size:11px}.chart{width:100%;height:190px;display:block;margin:5px 0}.term-foot{display:flex;justify-content:space-between;color:#a99fbe;font-size:10px;border-top:1px solid #ffffff12;padding-top:13px}
+    .section{padding:62px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.kicker{color:#b69bff;font-size:11px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.section h2{font-size:32px;letter-spacing:-1px;margin:7px 0}.sub{color:var(--muted);max-width:600px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:linear-gradient(145deg,#211735,#191126);border:1px solid #ffffff13;border-radius:17px;padding:21px}.card-icon{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;background:#8b5cf626;color:#d9c5ff;font-size:20px}.card h3{margin:15px 0 6px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px}.tag{font-size:10px;color:#cbbaff;background:#8b5cf620;border-radius:50px;padding:5px 9px;display:inline-block;margin-top:13px}
+    .dashboard{display:grid;grid-template-columns:220px 1fr;gap:15px}.side,.mainpanel{background:#1b1230;border:1px solid #ffffff13;border-radius:18px;padding:18px}.side h4{font-size:11px;color:#a99fbe;letter-spacing:1.3px;margin:8px 10px 15px}.side button{width:100%;text-align:left;background:none;border:0;color:#c8bfd8;padding:11px;border-radius:10px;font-size:13px}.side button.active,.side button:hover{background:#8b5cf626;color:#fff}.dash-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:17px}.dash-top h3{margin:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.stat{padding:15px;border-radius:13px;background:#ffffff08;border:1px solid #ffffff0c}.stat small{color:#a99fbe;font-size:10px}.stat b{display:block;font-size:22px;margin-top:5px}.muted{color:var(--muted)}.table{width:100%;border-collapse:collapse;margin-top:15px;font-size:12px}.table th,.table td{text-align:left;padding:12px 8px;border-bottom:1px solid #ffffff12}.table th{color:#a99fbe;font-weight:600}.pill{padding:4px 8px;border-radius:30px;background:#32d49a1b;color:var(--green);font-size:10px}
+    .course{display:flex;gap:14px;align-items:center}.course-art{width:74px;height:74px;flex:none;border-radius:14px;background:linear-gradient(140deg,#8b5cf6,#e94369);display:grid;place-items:center;font-size:24px}.course h3{margin:0 0 5px}.course p{margin:0;color:var(--muted);font-size:12px}.course .tag{margin-top:8px}
+    .cta{margin:45px 0 65px;border:1px solid #9a7aff55;border-radius:23px;padding:35px;background:radial-gradient(circle at 85% 20%,#a855f733,transparent 30%),linear-gradient(110deg,#271744,#21112d);display:flex;justify-content:space-between;align-items:center;gap:20px}.cta h2{margin:0 0 7px;font-size:28px}.cta p{color:var(--muted);margin:0}
+    footer{border-top:1px solid #ffffff15;padding:27px 0 35px;color:#a99fbe;font-size:11px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.risk{margin-top:18px;max-width:900px;line-height:1.7}
+    .modal{position:fixed;inset:0;background:#080511d9;display:none;place-items:center;padding:18px;z-index:30}.modal.show{display:grid}.modal-box{width:min(430px,100%);background:#211735;border:1px solid #ffffff22;border-radius:20px;padding:25px;box-shadow:0 20px 70px #000a}.modal-box h2{margin:0 0 6px}.modal-box p{color:var(--muted);font-size:13px}.field{display:block;margin:14px 0}.field span{display:block;font-size:11px;color:#c9bfdc;margin-bottom:6px}.field input{width:100%;border:1px solid #514064;background:#130c20;color:white;border-radius:10px;padding:12px;outline:none}.field input:focus{border-color:#a78bfa}.modal-actions{display:flex;gap:9px;margin-top:17px}.modal-actions .btn{flex:1}.close{float:right;background:none;color:#b9b1d0;border:0;font-size:22px}.notice{font-size:12px;color:#ffb6c1;min-height:18px;margin-top:8px}.hidden{display:none!important}
+    @media(max-width:850px){.links{display:none}.menu{display:block}.hero{grid-template-columns:1fr;padding-top:55px;gap:30px}.cards{grid-template-columns:1fr 1fr}.dashboard{grid-template-columns:1fr}.side{display:flex;overflow:auto;gap:5px}.side h4{display:none}.side button{white-space:nowrap;width:auto}.cta{align-items:flex-start;flex-direction:column}}
+    @media(max-width:560px){.actions .btn:not(.primary){display:none}.hero{padding-top:42px}.cards{grid-template-columns:1fr}.section{padding:45px 0}.section h2{font-size:27px}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}.terminal{padding:15px}.chart{height:160px}.cta{padding:25px}.table{font-size:10px}.table th,.table td{padding:10px 4px}}
+
+    /* CapitalMaster Academy brand refresh */
+    .brand-name{display:block;font-size:14px;letter-spacing:1.15px;font-weight:900}
+    .brand small{letter-spacing:2.4px}
+    .mark{font-size:18px}
+    .hero h1{max-width:690px}
+    .hero .lead{line-height:1.8}
+    .hero-proof{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
+    .hero-proof span{border:1px solid #ffffff18;background:#ffffff08;border-radius:9px;padding:8px 11px;color:#e7def8;font-size:11px}
+    .hero-proof b{color:#ff8296;margin-right:5px}
+    .academy-banner{position:relative;overflow:hidden;border:1px solid #ffffff1b;border-radius:18px;padding:24px;margin:10px 0 28px;background:linear-gradient(105deg,#321b58,#21112d 62%,#4a1834)}
+    .academy-banner:after{content:"";position:absolute;width:210px;height:210px;border:1px solid #ffffff16;border-radius:50%;right:-55px;top:-100px;box-shadow:0 0 0 24px #ffffff08,0 0 0 48px #ffffff05}
+    .academy-banner h2{font-size:clamp(21px,3vw,29px);margin:0 0 7px}
+    .academy-banner p{color:#d1c5e4;margin:0;max-width:690px;font-size:13px}
+    .academy-banner .banner-label{display:inline-block;color:#ff9aab;font-size:10px;font-weight:900;letter-spacing:1.7px;margin-bottom:8px}
+    .section-head .kicker{color:#c3a9ff}
+    .card{transition:transform .2s ease,border-color .2s ease}
+    .card:hover{transform:translateY(-3px);border-color:#9b78ff66}
+    @media(max-width:560px){.brand-name{font-size:12px}.academy-banner{padding:20px}}
+
+  </style>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="brand" href="#"><span class="mark">C</span><span><span class="brand-name">CAPITALMASTER ACADEMY</span><small>POWERED BY CMA</small></span></a>
+  <nav class="links"><a href="#markets">Markets</a><a href="#academy">Academy</a><a href="#dashboard">Student portal</a><a href="#about">About CMA</a></nav>
+  <div class="actions"><button class="btn" onclick="openModal('login')">Log in</button><button class="btn primary" onclick="openModal('register')">Create account</button></div>
+</div></header>
+<main>
+<section class="wrap hero">
+ <div><span class="eyebrow"><i class="dot"></i> CapitalMaster Academy · Powered by CMA</span>
+  <h1>Master the markets.<br><span class="gradient">Build your future.</span></h1>
+  <p class="lead">Welcome to CapitalMaster Academy, the learning hub powered by CMA. Develop practical market knowledge, strengthen your trading analysis and build disciplined habits through structured education.</p>
+  <div class="hero-buttons"><button class="btn primary" onclick="openModal('register')">Get started <span aria-hidden="true">→</span></button><a class="btn" href="#academy">Explore courses</a></div>
+  <div class="trust"><span>Structured learning</span><span>Risk-aware education</span><span>Student workspace</span></div>
+  <div class="hero-proof"><span><b>01</b> Learn the foundations</span><span><b>02</b> Practise your analysis</span><span><b>03</b> Track your progress</span></div>
+ </div>
+ <div class="terminal">
+  <div class="term-head"><b>Market watch</b><span class="live">● MARKET PREVIEW</span></div>
+  <div class="price-grid">
+   <div class="price"><small>Volatility 100 Index</small><strong id="p1">—</strong><span class="up">Sample display</span></div>
+   <div class="price"><small>Volatility 75 Index</small><strong id="p2">—</strong><span class="down">Sample display</span></div>
+   <div class="price"><small>EUR/USD</small><strong id="p3">—</strong><span class="up">Sample display</span></div>
+   <div class="price"><small>Gold / USD</small><strong id="p4">—</strong><span class="down">Sample display</span></div>
+  </div>
+  <svg class="chart" viewBox="0 0 520 190" preserveAspectRatio="none" aria-label="Illustrative market chart">
+   <defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9b78ff" stop-opacity=".35"/><stop offset="1" stop-color="#9b78ff" stop-opacity="0"/></linearGradient></defs>
+   <g stroke="#ffffff12" stroke-width="1"><path d="M0 35H520M0 80H520M0 125H520M0 170H520"/></g>
+   <path d="M0 135 C25 125 35 143 55 118 S90 105 110 120 S145 85 165 96 S195 60 220 79 S250 92 275 65 S310 78 330 51 S365 68 385 42 S420 65 440 38 S480 48 520 20 L520 190 L0 190Z" fill="url(#fill)"/>
+   <path d="M0 135 C25 125 35 143 55 118 S90 105 110 120 S145 85 165 96 S195 60 220 79 S250 92 275 65 S310 78 330 51 S365 68 385 42 S420 65 440 38 S480 48 520 20" fill="none" stroke="#b49aff" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+  <div class="term-foot"><span>Illustrative interface preview</span><span>Live feed: connect Deriv API</span></div>
+ </div>
+</section>
+<section class="wrap" aria-label="About CapitalMaster Academy">
+  <div class="academy-banner">
+    <span class="banner-label">YOUR KNOWLEDGE. YOUR EDGE.</span>
+    <h2>CapitalMaster Academy</h2>
+    <p>A modern trading education experience from CMA Authorities — bringing learning pathways, market awareness and student resources together in one place.</p>
+  </div>
+ </section>
+ <section class="section wrap" id="markets">
+ <div class="section-head"><div><div class="kicker">Market workspace</div><h2>Explore the markets</h2><p class="sub">A clean watchlist layout designed for market information and analysis. Prices below are placeholders until a Deriv market-data connection is configured.</p></div><span class="tag">API connection pending</span></div>
+ <div class="cards">
+  <article class="card"><div class="card-icon">↗</div><h3>Market watchlist</h3><p>Keep selected instruments together and follow market movements in one place.</p><span class="tag">Ready for live data integration</span></article>
+  <article class="card"><div class="card-icon">⌁</div><h3>Chart analysis</h3><p>Prepare chart views for candlesticks, price action, trends and technical lessons.</p><span class="tag">Chart module planned</span></article>
+  <article class="card"><div class="card-icon">◎</div><h3>Deriv connection</h3><p>Link a Deriv account through its official authorisation flow. CMA never asks for a Deriv password.</p><span class="tag">OAuth setup required</span></article>
+ </div>
+</section>
+<section class="section wrap" id="academy">
+ <div class="section-head"><div><div class="kicker">CapitalMaster learning hub</div><h2>Build skills with a clear pathway</h2><p class="sub">Explore guided learning in candlestick reading, market sessions and risk management. Progress tools can expand as the academy grows.</p></div></div>
+ <div class="cards">
+  <article class="card"><div class="course"><div class="course-art">◒</div><div><h3>Candlestick mastery</h3><p>Candle anatomy, patterns, confirmation and risk management.</p><span class="tag">Beginner to intermediate</span></div></div></article>
+  <article class="card"><div class="course"><div class="course-art">◷</div><div><h3>Forex market sessions</h3><p>Asian, London and New York sessions, overlaps and volatility.</p><span class="tag">Market structure</span></div></div></article>
+  <article class="card"><div class="course"><div class="course-art">⌖</div><div><h3>Risk management</h3><p>Position sizing, stop-loss planning and trading psychology.</p><span class="tag">Essential skills</span></div></div></article>
+ </div>
+</section>
+<section class="section wrap" id="dashboard">
+ <div class="section-head"><div><div class="kicker">Student portal</div><h2>Your CMA dashboard</h2><p class="sub">Sign in to see your student workspace. This preview shows the planned layout; live balances and trading history will only appear after secure Deriv API integration.</p></div><button class="btn primary" onclick="openModal('login')">Sign in to dashboard</button></div>
+ <div class="dashboard">
+  <aside class="side"><h4>WORKSPACE</h4><button class="active">▦ Overview</button><button onclick="openModal('login')">▤ My courses</button><button onclick="openModal('login')">◷ Learning progress</button><button onclick="connectDeriv()">↗ Connect Deriv</button><button onclick="openModal('login')">⚙ Settings</button></aside>
+  <div class="mainpanel">
+   <div class="dash-top"><div><h3>Welcome to CMA Academy</h3><span class="muted" style="font-size:12px">Your learning and market workspace</span></div><span class="pill" id="accountStatus">Preview mode</span></div>
+   <div class="stats"><div class="stat"><small>COURSES AVAILABLE</small><b>03</b></div><div class="stat"><small>LEARNING TRACKER</small><b>0%</b></div><div class="stat"><small>TRADING ACCOUNT</small><b style="font-size:15px">Not connected</b></div></div>
+   <table class="table"><thead><tr><th>WORKSPACE ITEM</th><th>STATUS</th><th>NEXT STEP</th></tr></thead><tbody>
+    <tr><td>Student profile</td><td><span class="pill">Available</span></td><td>Create account</td></tr>
+    <tr><td>Course library</td><td><span class="pill">Preview</span></td><td>Sign in</td></tr>
+    <tr><td>Deriv account link</td><td><span class="muted">Not connected</span></td><td>Authorise securely</td></tr>
+    <tr><td>Trading activity</td><td><span class="muted">Not enabled</span></td><td>API integration + testing</td></tr>
+   </tbody></table>
+  </div>
+ </div>
+</section>
+<section class="wrap"><div class="cta"><div><h2>Your next chapter starts here.</h2><p>Join CapitalMaster Academy and take the next step in your trading education journey.</p></div><button class="btn red" onclick="openModal('register')">Create your account →</button></div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><a class="brand" href="#"><span class="mark">C</span><span><span class="brand-name">CAPITALMASTER ACADEMY</span><small>POWERED BY CMA</small></span></a><span>© <span id="year"></span> CapitalMaster Academy · Powered by CMA Authorities. All rights reserved.</span><span><a href="#about">About</a>　·　<a href="#academy">Courses</a>　·　<a href="https://developers.deriv.com/" target="_blank" rel="noreferrer">Deriv API docs</a></span></div>
+ <div class="risk" id="about">Risk notice: Trading involves risk and may result in the loss of capital. CapitalMaster Academy content is for education only, is not investment advice and does not guarantee trading results. CMA Academy is not representing that any trading outcome or profit is assured. Deposits, withdrawals and real-money trading are not enabled in this starter release.</div>
+</div></footer>
+
+<div class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal-box"><button class="close" onclick="closeModal()" aria-label="Close">×</button><h2 id="modalTitle">Create your account</h2><p id="modalDesc">Join CMA Academy to access your student workspace.</p>
+  <form id="authForm">
+   <label class="field" id="nameField"><span>Full name</span><input name="name" autocomplete="name" placeholder="Your full name" minlength="2"></label>
+   <label class="field"><span>Email address</span><input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+   <label class="field"><span>Password</span><input name="password" type="password" autocomplete="current-password" placeholder="At least 10 characters" minlength="10" required></label>
+   <div class="notice" id="formNotice" role="status"></div>
+   <div class="modal-actions"><button class="btn primary" type="submit" id="submitBtn">Create account</button><button class="btn" type="button" onclick="toggleAuthMode()">I have an account</button></div>
+  </form>
+  <p style="font-size:10px;margin-top:14px">By continuing, you agree to use this service responsibly. Do not share your password with anyone.</p>
+ </div>
+</div>
+<script>
+ let authMode="register";
+ const modal=document.getElementById("authModal");
+ function openModal(mode){authMode=mode;renderAuth();modal.classList.add("show")}
+ function closeModal(){modal.classList.remove("show")}
+ function toggleAuthMode(){authMode=authMode==="register"?"login":"register";renderAuth()}
+ function renderAuth(){
+  const reg=authMode==="register";
+  document.getElementById("modalTitle").textContent=reg?"Create your account":"Welcome back";
+  document.getElementById("modalDesc").textContent=reg?"Join CMA Academy to access your student workspace.":"Sign in to continue to your CMA workspace.";
+  document.getElementById("nameField").classList.toggle("hidden",!reg);
+  document.getElementById("nameField").querySelector("input").required=reg;
+  document.getElementById("submitBtn").textContent=reg?"Create account":"Log in";
+  document.querySelector(".modal-actions button:last-child").textContent=reg?"I have an account":"Create an account";
+  document.getElementById("formNotice").textContent="";
+ }
+ document.getElementById("authForm").addEventListener("submit",async e=>{
+  e.preventDefault();const form=new FormData(e.target);const payload=Object.fromEntries(form.entries());
+  const notice=document.getElementById("formNotice");const btn=document.getElementById("submitBtn");
+  btn.disabled=true;btn.textContent="Please wait…";notice.textContent="";
+  try{
+   const r=await fetch(authMode==="register"?"/api/register":"/api/login",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+   const data=await r.json();if(!r.ok)throw new Error(data.error||"Unable to continue.");
+   notice.style.color="#32d49a";notice.textContent="Signed in successfully. Your student session is active.";
+   document.getElementById("accountStatus").textContent="Signed in";
+   setTimeout(()=>{closeModal();document.getElementById("accountStatus").textContent="Student session active";},700);
+  }catch(err){notice.style.color="#ff9eae";notice.textContent=err.message}
+  finally{btn.disabled=false;btn.textContent=authMode==="register"?"Create account":"Log in"}
+ });
+ async function connectDeriv(){
+  try{const r=await fetch("/api/me");const d=await r.json();if(!d.user){openModal("login");return;}window.location.href="/auth/deriv";}
+  catch{alert("Please sign in first.")}
+ }
+ document.getElementById("year").textContent=new Date().getFullYear();
+ fetch("/api/me").then(r=>r.json()).then(d=>{if(d.user)document.getElementById("accountStatus").textContent="Signed in";if(d.derivConnected)document.getElementById("accountStatus").textContent="Deriv connected";}).catch(()=>{});
+ const q=new URLSearchParams(location.search);if(q.get("deriv")==="connected"){document.getElementById("accountStatus").textContent="Deriv connected";history.replaceState({}, "", "/");}
+ if(q.get("deriv")==="cancelled")history.replaceState({}, "", "/");
+</script>
+</body></html>
