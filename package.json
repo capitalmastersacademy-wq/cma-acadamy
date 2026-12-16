@@ -1,28 +1,5 @@
-{
-  "name": "cma-academy",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "express": "4.21.2"
-  },
-  "engines": {
-    "node": ">=20"
-  }
-}
-{
-  "name": "cma-academy",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "express": "4.21.2"
 
-  },{
+{
   "name": "cma-academy",
   "version": "1.0.0",
   "private": true,
@@ -30,29 +7,8 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "express": "4.21.2",
-    "openai": "^5.0.0",
-    "google-auth-library": "^10.0.0"
+    "express": "4.21.2"
   },
-  "engines": {
-    "node": ">=20"
-  }
-}{
-  "name": "cma-academy",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "express": "4.21.2",
-    "openai": "^5.0.0",
-    "google-auth-library": "^10.0.0"
-  },
-  "engines": {
-    "node": ">=20"
-  }
-}
   "engines": {
     "node": ">=20"
   }
