@@ -1,4 +1,5 @@
 
+
 {
   "name": "cma-academy",
   "version": "1.0.0",
@@ -7,7 +8,12 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "express": "4.21.2"
+    "express": "4.21.2",
+    "pg": "^8.16.3",
+    "bcryptjs": "^3.0.2",
+    "express-session": "^1.18.2",
+    "connect-pg-simple": "^10.0.0",
+    "helmet": "^8.1.0"
   },
   "engines": {
     "node": ">=20"
